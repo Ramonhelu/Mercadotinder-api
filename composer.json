@@ -1,0 +1,7 @@
+{
+  "name": "lalo/mercadotinder-api",
+  "description": "API para MercadoTinder con PHPMailer",
+  "require": {
+    "phpmailer/phpmailer": "^6.9"
+  }
+}
